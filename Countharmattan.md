@@ -3,9 +3,13 @@
 This is a timer application for Meego/Harmattan by Jukka Nousiainen.
 Cloned from the gitorious archive 08/2016.
 
+The software is licensed under the Gnu Public License version 3.
+
+This is a nice example how to use QML + some java code to implement a count down timer. Also a nice example how to use the Pathview QML element (used to set the start time). 
+
 ## Building
 
-Prerequisites: Nokia QtSDK.
+Prerequisites: Nokia QtSDK 1.2.1 and Qt Creator 2.4.1 (Qt 4.7.4).
 
 Start QtCreator and create a new project:
 
