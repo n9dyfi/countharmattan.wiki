@@ -17,5 +17,6 @@ Target Setup: Qt Simulator
 
 ## Running
 
-Click the run button to run the app in the Qt Simulator. Remember to choose com.nokia.extras platform = Harmattan in the simulator application settings.
+Click the run button to run the application in the Qt Simulator. Remember to choose com.nokia.extras platform = Harmattan in the simulator application settings.
+
 ![](https://cloud.githubusercontent.com/assets/6352990/17943452/1f1e694a-6a44-11e6-9883-b6df6e521a95.jpg)
