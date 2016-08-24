@@ -5,7 +5,7 @@ Cloned from the gitorious archive 08/2016.
 
 The software is licensed under the Gnu Public License version 3.
 
-This is a nice example how to use QML + some java code to implement a count down timer. Also a nice example how to use the Pathview QML element (used to set the start time) and a simple sound effect (as the alarm sound when the count reaches zero). 
+This is a nice example how to use QML + some java code to implement a count down timer. Also a nice example how to use the Pathview QML element (used to set the start time) and a simple sound effect (an alarm sound when the count reaches zero). 
 
 ## Building
 
