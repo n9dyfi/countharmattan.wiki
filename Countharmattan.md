@@ -7,7 +7,7 @@ The software is licensed under the Gnu Public License version 3.
 
 This is a nice example how to use QML + some java code to implement a count down timer. Also a nice example how to use the Pathview QML element (used to set the start time) and a simple sound effect (an alarm sound when the count reaches zero). 
 
-## Building
+## Project setup
 
 Prerequisites: Nokia QtSDK 1.2.1 and Qt Creator 2.4.1 (Qt 4.7.4).
 
