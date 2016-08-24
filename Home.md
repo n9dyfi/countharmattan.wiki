@@ -15,5 +15,5 @@ Start QtCreator and create a new project:
 
 Target Setup: Qt Simulator
 
-
+![](![countharmattan-01](https://cloud.githubusercontent.com/assets/6352990/17943452/1f1e694a-6a44-11e6-9883-b6df6e521a95.jpg))
 
