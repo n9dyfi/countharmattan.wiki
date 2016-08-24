@@ -1,3 +1,4 @@
+# Countharmattan
 ##  Introduction
 
 This is a timer application for Meego/Harmattan by Jukka Nousiainen.
